@@ -1,0 +1,10 @@
+[lcl-host]
+realm-apid = 'localhost'
+
+[org]
+apid = 'priiyajha'
+
+[service]
+apid = 'next-rip'
+category = 'javascript'
+cert-style = 'acme'
